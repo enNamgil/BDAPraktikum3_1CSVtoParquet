@@ -2,7 +2,7 @@
 ## Konversi CSV ke Parquet
 
 ### 👨‍💻 Disusun oleh
-** 20124122 Risna De Sinta**
+**20123034 Kholid Abdan Syakuro dan 20124122 Risna De Sinta**
 
 ### 🎯 Tujuan
 Melakukan konversi file CSV menjadi Parquet untuk melihat efisiensi ukuran file menggunakan Python (pandas + pyarrow).
